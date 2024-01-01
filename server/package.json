@@ -7,7 +7,7 @@
   "license": "ISC",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "nodemon index.js"
+    "start": "node init && nodemon index.js"
   },
   "dependencies": {
     "api": "^6.1.1",
